@@ -1,6 +1,10 @@
 # travel-data-analysis
 국내·해외여행 데이터 비교 분석 및 머신러닝 기반 여행 선택 방안
 
+(코랩에서 열기)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hyensuk/travel-data-analysis/blob/main/travel_analysis.ipynb)
+
+
 # 한국인의 국내·해외여행 선택 요인 분석 및 합리적인 여행 선택 방안 제시
 
 **2025년 국민여행조사 데이터를 중심으로**
